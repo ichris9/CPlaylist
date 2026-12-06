@@ -3,10 +3,10 @@
 #define MAX_SIZE 100
 
 //defining a struct for the stack
-typedef(){
-    arr[MAX_SIZE];
+typedef struct{
+    int arr[MAX_SIZE];
     int top;
-}Stack
+}Stack;
 
 //initializing the stack without top (-1)
 void stack_init(Stack *stack){
@@ -50,5 +50,5 @@ int peek(Stack *stack){
         printf("Stack is empty\n");
         return -1;
     }
-    return stack = -> arr[stack -> top];
+    return stack -> arr[stack -> top];
 }
