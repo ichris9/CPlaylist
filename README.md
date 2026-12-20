@@ -1,5 +1,6 @@
 # CPlaylist
-
+integrantes: Christian Hugo Cavalcante dos Santos, 859621
+             Pedro Augusto Cabrera, 859624
 Gerenciador de playlist de musicas em linguagem C, executado no terminal.
 O projeto usa duas estruturas de dados:
 
