@@ -1,0 +1,33 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: gcc build project",
+            "command": "/usr/bin/gcc",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-Wall",
+                "-Wextra",
+                "-I${workspaceFolder}/playlist",
+                "-I${workspaceFolder}/stack",
+                "-I${workspaceFolder}/doubly_linked_list",
+                "${workspaceFolder}/main.c",
+                "${workspaceFolder}/playlist/playlist.c",
+                "${workspaceFolder}/stack/stack.c",
+                "${workspaceFolder}/doubly_linked_list/dll.c",
+                "-o",
+                "${workspaceFolder}/main"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
